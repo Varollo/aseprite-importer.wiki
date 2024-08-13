@@ -14,7 +14,9 @@ TODO
 
 The `AsepriteAnimator` class can be used to handle *animations* of a *sprite sheet*.
 
-To create an **instance**, it requires loaded **AsepriteSheet** (more about it on the ["Core" page](https://github.com/Varollo/aseprite-importer/wiki/core.md#2-loading-the-sprite-sheet-data)), and a **counter** object.
+To create an **instance**, it requires loaded **AsepriteSheet** (more about it on the ["Core" page](https://github.com/Varollo/aseprite-importer/wiki/Core-Library#2-loading-the-sprite-sheet-data)), and a **counter** object.
+
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.asepriteanimator)
 
 ### 2.1 The Counter Object
 
@@ -26,8 +28,8 @@ You can skip implementing the `IAnimationCounter` *interface* by using one of tw
 
 Both set their `DrawOrder` to `int.MinValue`, so they run before any other *drawable component*, but if needed, you can provide a custom `drawOrder`, as an optional *parameter*.
 
-- [DrawTimeCounter](https://github.com/Varollo/aseprite-importer/wiki/docs/AsepriteImporter.MG/varollo.asepriteimporter.mg.drawtimecounter.md): counts the amount of **milliseconds** passed since last frame.
-- [DrawFrameCounter](https://github.com/Varollo/aseprite-importer/wiki/docs/AsepriteImporter.MG/varollo.asepriteimporter.mg.drawframecounter.md): counts up (+1) for every time its `Draw(GameTime)` method is called.
+- [DrawTimeCounter](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.drawtimecounter): counts the amount of **milliseconds** passed since last frame.
+- [DrawFrameCounter](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.drawframecounter): counts up (+1) for every time its `Draw(GameTime)` method is called.
 
 > **&#9432; QUICK INFO** </br>
 > Generally, you want to use the `DrawTimeCounter`, since **Aseprite** stores frame times as milliseconds.
@@ -61,6 +63,8 @@ public class MyCounter : IAnimationCounter
 }
 ```
 
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.ianimationcounter)
+
 ## 3. Drawing the Frame
 
 The **animator** itself doesn't *Draw* the *texture*, rather, you call the `GetFrame(string)` method, passing in the `name` of the animation, which returns a `Rectangle` representing the area on the *texture* corresponding to the current frame.
@@ -76,15 +80,19 @@ private void Draw(GameTime gameTime)
     Rectangle monsterFrame = animator.GetFrame("monster.idle");
 
     spriteBatch.Begin();
+
     spriteBatch.Draw(texture, position, playerFrame, Color.White);
     spriteBatch.Draw(texture, position, monsterFrame, Color.White);
+
     spriteBatch.End();
 }
 ```
 
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.asepriteanimator#getframestring)
+
 ## 4. Full Documentation
 
-To go more in depth about all the **MonoGame** *library*'s *methods* and *classes*, you may find the **full documentation** [here](https://github.com/Varollo/aseprite-importer/wiki/docs/AsepriteImporter.MG/index.md).
+To go more in depth about all the **MonoGame** *library*'s *methods* and *classes*, you may find the **full documentation** [here](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.index).
 
 ----------------------------------------
 
