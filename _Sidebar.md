@@ -1,20 +1,48 @@
-## Pages
+## Wiki Pages
 
-| [**Home**](Home.md) |
-| - |
-
-| **Core Library** |
-| - |
-| [1. Installation](pages/core.md#1-installation-process) |
-| [2. Usage](pages/core.md#2-loading-the-sprite-sheet-data) |
-| [3. Documentation](pages/docs/AsepriteImporter/index.md) |
-
-| **MonoGame Module** |
-| - |
-| [1. Installation](pages/monogame.md#1-installation-process) |
-| [2. Usage](pages/monogame.md#2-animating-with-the-asepriteanimator) |
-| [3. Documentation](pages/docs/AsepriteImporter.MG/index.md) |
-
-| **Aseprite** |
-| - |
-| [1. Exporting a Sprite Sheet](pages/aseprite.md#exporting-a-sprite-sheet-on-aseprite) |
+<table align="right">
+  <tr>
+    <td align="left">
+      <ul>
+        <li><a href="https://github.com/Varollo/aseprite-importer/wiki"> HOME </a></li>
+        <ul>
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki#picking-a-target-framework">
+            Picking a Target Framework </a></li>
+        </ul>
+</ul></td></tr>
+  <tr align="left">
+    <td>
+      <ul>
+        <li><a href="https://github.com/Varollo/aseprite-importer/wiki/aseprite"> ASEPRITE </a></li>
+        <ul>
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/aseprite#exporting-a-sprite-sheet-on-aseprite"> 
+            Exporting a Sprite Sheet </a></li>
+        </ul>
+</ul></td></tr>
+  <tr align="left">
+    <td>
+      <ul>
+        <li><a href="https://github.com/Varollo/aseprite-importer/wiki/core"> CORE LIBRARY </a></li>
+        <ul>
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/core#1-installation-process"> 
+            Installation </a></li>
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/core#2-loading-the-sprite-sheet-data"> 
+            Usage </a></li>
+          <li><a href="https://raw.githubusercontent.com/wiki/Varollo/aseprite-importer/pages/docs/AsepriteImporter/index.md"> 
+            Documentation </a></li>
+        </ul>
+</ul></td></tr>
+<tr align="left">
+    <td>
+      <ul>
+        <li><a href="https://github.com/Varollo/aseprite-importer/wiki/monogame"> MONOGAME MODULE </a></li>
+        <ul>
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/monogame#1-installation-process"> 
+            Installation </a></li>
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/monogame#2-animating-with-the-asepriteanimator"> 
+            Usage </a></li>
+          <li><a href="https://raw.githubusercontent.com/wiki/Varollo/aseprite-importer/pages/docs/AsepriteImporter.MD/index.md"> 
+            Documentation </a></li>
+        </ul>
+</ul></td></tr>
+</table>
