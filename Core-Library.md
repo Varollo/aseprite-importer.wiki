@@ -1,10 +1,4 @@
-<img style="align: center;" src="../imgs/title.png"/>
-<table align="center">
-  <th><a href="../index.md">   Home     </a></th>
-  <th><a href="aseprite.md">   Aseprite </a></th>
-  <th><a style="color: gray;"> Core     </a></th>
-  <th><a href="monogame.md">   MonoGame </a></th>
-</table>
+<img style="align: center;" src="imgs/title.png"/>
 
 ----------------------------------------
 
@@ -12,36 +6,9 @@
 
 This section explains the installation process and use of the **Core** module of the Library.
 
-## 1. Installing the `.dll`
+## 1. Installation Process
 
-Firstly, download the `AsepriteImporter.dll` file, on the [Releases](https://github.com/Varollo/aseprite-importer/releases) page, from the latest version.
-
-The installation process varies depending on your *framework* of choice.
-
-### 1.1 Installing the Core `.dll` on a **.NET** project
-
-There are a few ways to add a reference to the `.dll` *assembly*, here are some options:
-
-**Through the Project File (`.csproj`):** 
-  1. Edit your **project file**;
-  2. Include the following *XML* **markup**:
-```xml
-<ItemGroup>
-  <Reference Include="AsepriteImporter">
-    <HintPath> {PATH_TO_DLL}\AsepriteImporter.dll </HintPath>
-  </Reference>
-</ItemGroup>
-```
-
-<br/>
-
-**Through _Visual Studio_:**
-  1. *Right-Click* the **Project** on the **Solution Explorer**;
-  2. Choose the *command* **Add > Project Reference**;
-  3. *Click* **Browse** on the *bottom-right* of the *Reference Manager Window*;
-  4. Locate the *directory* with the `AsepriteImporter.dll` file;
-  5. *Select* the *dll* file and *click* **Add**;
-  6. *Check* the **box** on the side of the added *reference*.
+TODO.
 
 ## 2. Loading the *Sprite Sheet Data*
 
