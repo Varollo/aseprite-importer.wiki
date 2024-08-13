@@ -25,9 +25,6 @@ On Visual Studio, open the `Package Manager Console`.
 > Tools > NuGet Package Manager > Package Manager Console
 
 ![Package Manager Console](imgs/install01.png)
-<h6 style="text-align: center;">
-    Opening the <b>Package Manager Console</b>.
-</h6>
 
 And paste the following command:
 
