@@ -41,7 +41,7 @@
             Installation </a></li>
           <li><a href="https://github.com/Varollo/aseprite-importer/wiki/Monogame-Module#2-animating-with-the-asepriteanimator"> 
             Usage </a></li>
-          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.md.index"> 
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.index"> 
             Documentation </a></li>
         </ul>
 </ul></td></tr>
