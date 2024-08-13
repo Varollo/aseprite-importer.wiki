@@ -66,7 +66,7 @@ private void LogFrameNames(AsepriteSheet sheet)
 }
 ```
 
-> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#frames)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepritesheet#frames)
 
 ### 3.2 Using the *frame* `Index`
 
@@ -82,7 +82,7 @@ private void LogFirstFrameName(AsepriteSheet sheet)
 }
 ```
 
-> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#item)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepritesheet#item)
 
 ### 3.3 Getting the *Animation Frames* by `Name`
 
@@ -102,7 +102,7 @@ private void LogFrameNamesOfAnimation(AsepriteSheet sheet, string animationName)
 }
 ```
 
-> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#item-1)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepritesheet#item-1)
 
 ## 4. Checking if the *Sprite Sheet* includes an *Animation*
 
@@ -117,13 +117,13 @@ private void LogTrueIfAnimationIsPresent(AsepriteSheet sheet, string animationNa
 }
 ```
 
-> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#hasanimationstring)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepritesheet#hasanimationstring)
 
 ## 5. Accessing the *Metadata*
 
 If your `.json` file contains *Aseprite* generated **Metadata**, and you need to retrieve any information from it, you can do so through the `AsepriteSheet` property `MetaData`.
 
-More information about configuring the generated **Metadata** on *Aseprite* can be found on the [project's README file](../../../README.md#4-using-the-tag-metadata).
+More information about configuring the generated **Metadata** on *Aseprite* can be found on the [Aseprite section](https://github.com/Varollo/aseprite-importer/wiki/Aseprite#4-using-the-tag-metadata).
 
 **EXAMPLE:**
 
@@ -134,7 +134,7 @@ private void LogAsepriteVersion(AsepriteSheet sheet)
 }
 ```
 
-> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#metadata)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepritesheet#metadata)
 
 ## 6. Full Documentation
 
