@@ -12,7 +12,7 @@ To export a *sprite sheet* in **Aseprite**, you can use the shortcut `Ctrl+E`, o
 
 > File > Export > Export Sprite Sheet
 
-![Export Sprite Sheet](../imgs/export01.gif)
+![Export Sprite Sheet](imgs/export01.gif)
 <p style="text-align: center; font-size: 13px; color: gray;">
     Exporting the Sprite Sheet on <b>Aseprite</b>.
 </p>
@@ -21,7 +21,7 @@ To export a *sprite sheet* in **Aseprite**, you can use the shortcut `Ctrl+E`, o
 
 For **Aseprite** to include a `.json` file together with the output *sprite sheet* image, you must check the box `JSON Data`, as seen below:
 
-![JSON Data](../imgs/export02.gif)
+![JSON Data](imgs/export02.gif)
 <p style="text-align: center; font-size: 13px; color: gray;">
     Enabling the <i>JSON Data</i>.
 </p>
@@ -32,7 +32,7 @@ You can also specify a custom path to the resulting `.json` file.
 
 In the case you have multiple *animations* on the same *sprite sheet*, you can use the `Item Filename` field.
 
-![JSON Data](../imgs/export04.gif)
+![JSON Data](imgs/export04.gif)
 <p style="text-align: center; font-size: 13px; color: gray;">
     Enabling the <i>JSON Data</i>.
 </p>
@@ -56,7 +56,7 @@ When exporting the *sprite sheet*, you can choose to include some extra *metadat
 
 To toggle on **Tag** *metadata*, check the box `Meta: Tags`.
 
-![Using Tag Metadata](../imgs/export03.gif)
+![Using Tag Metadata](imgs/export03.gif)
 <p style="text-align: center; font-size: 13px; color: gray;">
     Including <b>Tag</b> <i>metadata</i>.
 </p>
