@@ -1,6 +1,6 @@
 ## Wiki Pages
 
-<table align="right">
+<table align="center">
   <tr>
     <td align="left">
       <ul>
