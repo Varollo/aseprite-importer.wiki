@@ -46,6 +46,8 @@ private AsepriteSheet LoadMyData()
 }
 ```
 
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepritedataloader#loadjsondatastring)
+
 ## 3. Reading the *Frames* of a *Sprite Sheet Data*
 
 You can read the frame data deserialized into a `AsepriteSheet` object in three different ways:
