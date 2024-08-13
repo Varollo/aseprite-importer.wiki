@@ -2,14 +2,14 @@
 
 ## Varollo.AsepriteImporter.MG
 
-[AsepriteAnimation](./varollo.asepriteimporter.mg.asepriteanimation.md)
+[AsepriteAnimation](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.asepriteanimation.md)
 
-[AsepriteAnimator](./varollo.asepriteimporter.mg.asepriteanimator.md)
+[AsepriteAnimator](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.asepriteanimator.md)
 
-[DrawCounterBase](./varollo.asepriteimporter.mg.drawcounterbase.md)
+[DrawCounterBase](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.drawcounterbase.md)
 
-[DrawFrameCounter](./varollo.asepriteimporter.mg.drawframecounter.md)
+[DrawFrameCounter](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.drawframecounter.md)
 
-[DrawTimeCounter](./varollo.asepriteimporter.mg.drawtimecounter.md)
+[DrawTimeCounter](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.drawtimecounter.md)
 
-[IAnimationCounter](./varollo.asepriteimporter.mg.ianimationcounter.md)
+[IAnimationCounter](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.mg.ianimationcounter.md)

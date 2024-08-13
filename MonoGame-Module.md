@@ -14,7 +14,7 @@ TODO
 
 The `AsepriteAnimator` class can be used to handle *animations* of a *sprite sheet*.
 
-To create an **instance**, it requires loaded **AsepriteSheet** (more about it on the ["Core" page](./core.md#2-loading-the-sprite-sheet-data)), and a **counter** object.
+To create an **instance**, it requires loaded **AsepriteSheet** (more about it on the ["Core" page](https://github.com/Varollo/aseprite-importer/wiki/core.md#2-loading-the-sprite-sheet-data)), and a **counter** object.
 
 ### 2.1 The Counter Object
 
@@ -26,8 +26,8 @@ You can skip implementing the `IAnimationCounter` *interface* by using one of tw
 
 Both set their `DrawOrder` to `int.MinValue`, so they run before any other *drawable component*, but if needed, you can provide a custom `drawOrder`, as an optional *parameter*.
 
-- [DrawTimeCounter](./docs/AsepriteImporter.MG/varollo.asepriteimporter.mg.drawtimecounter.md): counts the amount of **milliseconds** passed since last frame.
-- [DrawFrameCounter](./docs/AsepriteImporter.MG/varollo.asepriteimporter.mg.drawframecounter.md): counts up (+1) for every time its `Draw(GameTime)` method is called.
+- [DrawTimeCounter](https://github.com/Varollo/aseprite-importer/wiki/docs/AsepriteImporter.MG/varollo.asepriteimporter.mg.drawtimecounter.md): counts the amount of **milliseconds** passed since last frame.
+- [DrawFrameCounter](https://github.com/Varollo/aseprite-importer/wiki/docs/AsepriteImporter.MG/varollo.asepriteimporter.mg.drawframecounter.md): counts up (+1) for every time its `Draw(GameTime)` method is called.
 
 > **&#9432; QUICK INFO** </br>
 > Generally, you want to use the `DrawTimeCounter`, since **Aseprite** stores frame times as milliseconds.
@@ -84,7 +84,7 @@ private void Draw(GameTime gameTime)
 
 ## 4. Full Documentation
 
-To go more in depth about all the **MonoGame** *library*'s *methods* and *classes*, you may find the **full documentation** [here](./docs/AsepriteImporter.MG/index.md).
+To go more in depth about all the **MonoGame** *library*'s *methods* and *classes*, you may find the **full documentation** [here](https://github.com/Varollo/aseprite-importer/wiki/docs/AsepriteImporter.MG/index.md).
 
 ----------------------------------------
 

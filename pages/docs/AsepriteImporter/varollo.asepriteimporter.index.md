@@ -2,18 +2,18 @@
 
 ## Varollo.AsepriteImporter
 
-[AsepriteDataLoader](./varollo.asepriteimporter.asepritedataloader.md)
+[AsepriteDataLoader](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepritedataloader.md)
 
-[AsepriteFrame](./varollo.asepriteimporter.asepriteframe.md)
+[AsepriteFrame](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepriteframe.md)
 
-[AsepriteSheet](./varollo.asepriteimporter.asepritesheet.md)
+[AsepriteSheet](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.asepritesheet.md)
 
 ## Varollo.AsepriteImporter.MetaData
 
-[AsepriteAnimationDirection](./varollo.asepriteimporter.metadata.asepriteanimationdirection.md)
+[AsepriteAnimationDirection](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.metadata.asepriteanimationdirection.md)
 
-[AsepriteLayerData](./varollo.asepriteimporter.metadata.asepritelayerdata.md)
+[AsepriteLayerData](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.metadata.asepritelayerdata.md)
 
-[AsepriteMetaData](./varollo.asepriteimporter.metadata.asepritemetadata.md)
+[AsepriteMetaData](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.metadata.asepritemetadata.md)
 
-[AsepriteTagData](./varollo.asepriteimporter.metadata.asepritetagdata.md)
+[AsepriteTagData](https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.metadata.asepritetagdata.md)

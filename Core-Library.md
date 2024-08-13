@@ -66,7 +66,7 @@ private void LogFrameNames(AsepriteSheet sheet)
 }
 ```
 
-> [Documentation Page.](./docs/core_docs/varollo.asepriteimporter.asepritesheet.md#frames)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#frames)
 
 ### 3.2 Using the *frame* `Index`
 
@@ -82,7 +82,7 @@ private void LogFirstFrameName(AsepriteSheet sheet)
 }
 ```
 
-> [Documentation Page.](./docs/core_docs/varollo.asepriteimporter.asepritesheet.md#item)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#item)
 
 ### 3.3 Getting the *Animation Frames* by `Name`
 
@@ -102,7 +102,7 @@ private void LogFrameNamesOfAnimation(AsepriteSheet sheet, string animationName)
 }
 ```
 
-> [Documentation Page.](./docs/core_docs/varollo.asepriteimporter.asepritesheet.md#item-1)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#item-1)
 
 ## 4. Checking if the *Sprite Sheet* includes an *Animation*
 
@@ -117,7 +117,7 @@ private void LogTrueIfAnimationIsPresent(AsepriteSheet sheet, string animationNa
 }
 ```
 
-> [Documentation Page.](./docs/core_docs/varollo.asepriteimporter.asepritesheet.md#hasanimationstring)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#hasanimationstring)
 
 ## 5. Accessing the *Metadata*
 
@@ -134,11 +134,11 @@ private void LogAsepriteVersion(AsepriteSheet sheet)
 }
 ```
 
-> [Documentation Page.](./docs/core_docs/varollo.asepriteimporter.asepritesheet.md#metadata)
+> [Documentation Page.](https://github.com/Varollo/aseprite-importer/wiki/docs/core_docs/varollo.asepriteimporter.asepritesheet.md#metadata)
 
 ## 6. Full Documentation
 
-To go more in depth about all the **Core** *library*'s *methods* and *classes*, you may find the **full documentation** [here](./docs/AsepriteImporter/index.md).
+To go more in depth about all the **Core** *library*'s *methods* and *classes*, you may find the **full documentation** [here](https://github.com/Varollo/aseprite-importer/wiki/docs/AsepriteImporter/index.md).
 
 ----------------------------------------
 
