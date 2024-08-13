@@ -1,10 +1,4 @@
 <img style="align: center;" src="imgs/title.png"/>
-<table align="center">
-  <th><a style="color: gray;">     Home     </a></th>
-  <th><a href="pages/aseprite.md"> Aseprite </a></th>
-  <th><a href="pages/core.md">     Core     </a></th>
-  <th><a href="pages/monogame.md"> MonoGame </a></th>
-</table>
 
 ----------------------------------------
 
