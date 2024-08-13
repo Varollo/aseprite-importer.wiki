@@ -8,7 +8,37 @@ This section explains the installation process and use of the **MonoGame** modul
 
 ## 1. Installation Process
 
-TODO
+There are many ways to install the package, here are some:
+
+### 1.1 .NET CLI
+
+Open your terminal of choice and past the following command:
+
+```shell
+dotnet add package AsepriteImporter.MG
+```
+
+### 1.2 Package Manager
+
+On Visual Studio, open the `Package Manager Console`.
+
+> Tools > NuGet Package Manager > Package Manager Console
+
+![Package Manager Console](imgs/install01.png)
+
+And paste the following command:
+
+```shell
+NuGet\Install-Package AsepriteImporter.MG
+```
+
+### 1.3 Package Reference
+
+Edit your **project** file (`.csproj`) and paste this line:
+
+```xml
+<PackageReference Include="AsepriteImporter.MG"/>
+```
 
 ## 2. Animating with the `AsepriteAnimator`
 
