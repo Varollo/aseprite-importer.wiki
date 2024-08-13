@@ -22,7 +22,12 @@ dotnet add package AsepriteImporter
 
 On Visual Studio, open the `Package Manager Console`.
 
-![Tools > NuGet Package Manager > Package Manager Console](imgs/install01.png)
+> Tools > NuGet Package Manager > Package Manager Console
+
+![Package Manager Console](imgs/install01.png)
+<p style="text-align: center; font-size: 13px; color: gray;">
+    Opening the <b>Package Manager Console</b>.
+</p>
 
 And paste the following command:
 
