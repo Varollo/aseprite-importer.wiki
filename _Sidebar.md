@@ -28,7 +28,7 @@
             Installation </a></li>
           <li><a href="https://github.com/Varollo/aseprite-importer/wiki/Core-Library#2-loading-the-sprite-sheet-data"> 
             Usage </a></li>
-          <li><a href="https://raw.githubusercontent.com/wiki/Varollo/aseprite-importer/pages/docs/AsepriteImporter/index.md"> 
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.index"> 
             Documentation </a></li>
         </ul>
 </ul></td></tr>
@@ -41,7 +41,7 @@
             Installation </a></li>
           <li><a href="https://github.com/Varollo/aseprite-importer/wiki/Monogame-Module#2-animating-with-the-asepriteanimator"> 
             Usage </a></li>
-          <li><a href="https://raw.githubusercontent.com/wiki/Varollo/aseprite-importer/pages/docs/AsepriteImporter.MD/index.md"> 
+          <li><a href="https://github.com/Varollo/aseprite-importer/wiki/varollo.asepriteimporter.md.index"> 
             Documentation </a></li>
         </ul>
 </ul></td></tr>
